@@ -112,6 +112,20 @@ Cada tenis tiene: ID automático, marca, modelo, categoría, color, talla, preci
 
 Interfaz oscura, moderna e inspirada en Nike / Adidas / FootLocker: tipografía bold, acentos en naranja y cian, tarjetas con sombra e hover, tabla con encabezados ordenables, sidebar fijo con navegación activa, navbar superior con avatar de usuario, modales centrados con transición de escala, toasts de notificación y animaciones de entrada (`fadeInUp`, `scaleIn`, `slideInRight`). Totalmente responsive: el sidebar colapsa a menú hamburguesa en pantallas menores a 992px.
 
+## 📸 Capturas del sistema
+
+| Login | Dashboard |
+| --- | --- |
+| ![Login](../docs/screenshots/01-login.png) | ![Dashboard](../docs/screenshots/02-dashboard.png) |
+
+| Inventario (tarjetas) | Inventario (tabla) |
+| --- | --- |
+| ![Inventario en tarjetas](../docs/screenshots/03-products-grid.png) | ![Inventario en tabla](../docs/screenshots/04-products-table.png) |
+
+| Formulario de producto | Factura de venta |
+| --- | --- |
+| ![Modal de nuevo producto](../docs/screenshots/05-product-modal.png) | ![Factura generada](../docs/screenshots/07-invoice.png) |
+
 ## 🏗️ Buenas prácticas aplicadas
 
 - Separación de responsabilidades: `storage.js` (datos) / `validation.js` (reglas) / `utils.js` (UI genérica) / controladores por página.
