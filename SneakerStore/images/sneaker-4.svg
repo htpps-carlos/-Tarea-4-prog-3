@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2ecc71"/>
+      <stop offset="100%" stop-color="#7be3a7"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="160" rx="16" fill="#1f2126"/>
+  <g transform="translate(20,55)">
+    <path d="M0 55 C 10 20, 40 10, 70 15 C 95 5, 130 0, 160 18 C 175 10, 195 15, 200 35 L 200 60 C 200 68, 190 72, 180 72 L 10 72 C 3 72, 0 65, 0 55 Z" fill="url(#g)" stroke="#0e0f11" stroke-width="2"/>
+    <path d="M60 15 C 80 25, 110 25, 140 20" stroke="#0e0f11" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <circle cx="90" cy="35" r="3" fill="#0e0f11"/>
+    <circle cx="105" cy="33" r="3" fill="#0e0f11"/>
+    <circle cx="120" cy="33" r="3" fill="#0e0f11"/>
+  </g>
+  <text x="120" y="140" font-family="Segoe UI, sans-serif" font-size="12" fill="#9a9ba3" text-anchor="middle">Adidas Superstar</text>
+</svg>

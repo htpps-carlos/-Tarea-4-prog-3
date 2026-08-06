@@ -1,0 +1,152 @@
+/* ============================================================
+   SneakerStore — Animaciones y transiciones suaves
+   ============================================================ */
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.04); }
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes shake {
+  10%, 90% { transform: translateX(-1px); }
+  20%, 80% { transform: translateX(2px); }
+  30%, 50%, 70% { transform: translateX(-4px); }
+  40%, 60% { transform: translateX(4px); }
+}
+
+.login-card {
+  animation: scaleIn 0.4s ease both;
+}
+
+.stat-card,
+.panel,
+.product-card {
+  animation: fadeInUp 0.35s ease both;
+}
+
+.products-grid .product-card:nth-child(1) { animation-delay: 0.02s; }
+.products-grid .product-card:nth-child(2) { animation-delay: 0.06s; }
+.products-grid .product-card:nth-child(3) { animation-delay: 0.1s; }
+.products-grid .product-card:nth-child(4) { animation-delay: 0.14s; }
+.products-grid .product-card:nth-child(5) { animation-delay: 0.18s; }
+.products-grid .product-card:nth-child(6) { animation-delay: 0.22s; }
+
+.stats-grid .stat-card:nth-child(1) { animation-delay: 0.02s; }
+.stats-grid .stat-card:nth-child(2) { animation-delay: 0.08s; }
+.stats-grid .stat-card:nth-child(3) { animation-delay: 0.14s; }
+.stats-grid .stat-card:nth-child(4) { animation-delay: 0.2s; }
+
+.data-table tbody tr {
+  animation: fadeIn 0.3s ease both;
+}
+
+.toast {
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.toast--visible {
+  opacity: 1 !important;
+  transform: translateX(0) !important;
+}
+
+.modal {
+  will-change: transform, opacity;
+}
+
+.field-error:not(:empty) {
+  animation: fadeIn 0.2s ease both;
+}
+
+.form-control.is-invalid {
+  animation: shake 0.4s ease;
+}
+
+.btn {
+  will-change: transform;
+}
+
+.sidebar__link,
+.product-card,
+.stat-card,
+.form-control,
+.data-table tbody tr,
+.data-table thead th {
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.spinner {
+  width: 18px;
+  height: 18px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+  display: inline-block;
+}
+
+.pulse {
+  animation: pulse 1.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
