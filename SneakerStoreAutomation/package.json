@@ -1,0 +1,38 @@
+{
+  "name": "sneakerstore-automation",
+  "version": "1.0.0",
+  "description": "Suite de automatización E2E para SneakerStore usando Selenium WebDriver, Mocha, Chai y Mochawesome. Implementa el patrón Page Object Model (POM).",
+  "main": "index.js",
+  "scripts": {
+    "pretest": "rimraf --glob \"reports/mochawesome/*.json\"",
+    "test": "mocha --config .mocharc.json --reporter mochawesome --reporter-options reportDir=reports/mochawesome,reportFilename=[name]-report,quiet=true,overwrite=true,html=false,json=true tests/**/*.test.js",
+    "test:login": "mocha --config .mocharc.json --reporter mochawesome --reporter-options reportDir=reports/mochawesome,reportFilename=[name]-report,quiet=true,overwrite=true,html=false,json=true tests/login.test.js",
+    "test:products": "mocha --config .mocharc.json --reporter mochawesome --reporter-options reportDir=reports/mochawesome,reportFilename=[name]-report,quiet=true,overwrite=true,html=false,json=true tests/createProduct.test.js tests/readProduct.test.js tests/updateProduct.test.js tests/deleteProduct.test.js",
+    "test:sales": "mocha --config .mocharc.json --reporter mochawesome --reporter-options reportDir=reports/mochawesome,reportFilename=[name]-report,quiet=true,overwrite=true,html=false,json=true tests/sales.test.js",
+    "report:merge": "mochawesome-merge \"reports/mochawesome/*.json\" > merged-report.json",
+    "report:generate": "marge merged-report.json --reportDir reports/html --inline --charts",
+    "posttest": "npm run report:merge && npm run report:generate",
+    "clean:reports": "rimraf --glob \"reports/mochawesome/*.json\" reports/html merged-report.json mochawesome-report \"screenshots/*.png\""
+  },
+  "keywords": [
+    "selenium",
+    "webdriver",
+    "mocha",
+    "chai",
+    "mochawesome",
+    "pom",
+    "e2e",
+    "qa-automation"
+  ],
+  "author": "SneakerStore QA Team",
+  "license": "MIT",
+  "devDependencies": {
+    "chai": "^4.4.1",
+    "mocha": "^10.4.0",
+    "mochawesome": "^7.1.3",
+    "mochawesome-merge": "^4.3.0",
+    "mochawesome-report-generator": "^6.2.0",
+    "rimraf": "^5.0.5",
+    "selenium-webdriver": "^4.21.0"
+  }
+}
